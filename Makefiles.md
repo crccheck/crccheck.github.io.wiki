@@ -31,7 +31,7 @@ gh-pages:
 
 
 # To bump versions, edit the `VERSION` file and then run `make version`, or
-# programmatically: `echo "2.3.4" > version && make version`
+# programmatically: `echo "1.2.3" > VERSION && make version`
 .PHONY: version
 version:
 	@$(SED) -i -r /version/s/[0-9.]+/$(VERSION)/ setup.py
