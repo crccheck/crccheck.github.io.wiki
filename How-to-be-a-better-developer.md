@@ -5,8 +5,10 @@ Chrisisms
 * If you liked it then you should have put a test on it [*](https://raw.githubusercontent.com/OpenNews/srccon-data/master/2014/transcripts/Lightning_Talks.md)
 * A good developer can take a set of specs and implement them quickly. A great developer can take a vague idea and implement it as if there were good specs.
 * if a config changes in a forest and no one else can replicate it, did it actually change? ("what is the sound of an undocumented config change" @dmclain)
+* Get frustrated
 
 Good ideas
 ----------
 
 * [Principle of least astonishment](https://en.wikipedia.org/wiki/Principle_of_least_astonishment)
+* Faster feedback loops -- Gene Kim
