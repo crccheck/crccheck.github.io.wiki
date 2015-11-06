@@ -7,6 +7,7 @@ Chrisisms
 * A great developer knows when _not_ to implement something
 * if a config changes in a forest and no one else can replicate it, did it actually change? ("what is the sound of an undocumented config change" @dmclain)
 * Get frustrated
+* Always work like you're training your replacement
 
 Good ideas
 ----------
