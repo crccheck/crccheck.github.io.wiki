@@ -16,3 +16,4 @@ Good ideas
 * Faster feedback loops -- Gene Kim
 * [Single responsibility principle](https://en.wikipedia.org/wiki/Single_responsibility_principle)
 * When you do things right, people won't be sure you've done anything at all. -- Futurama
+* You can change your attitude by changing your attitude
