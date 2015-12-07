@@ -6,14 +6,8 @@ ifeq ($(shell uname), Darwin)
 	SED = gsed
 endif
 
-help:
-	@echo "help"
-	@echo "-------------------------------------------------------"
-	@echo "make help     this help"
-	@echo "make clean    remove temporary files"
-	@echo "make test     run test suite"
-	@echo "make release  prep a release and upload to PyPI"
-
+help: ## Shows this help
+	@echo "$$(grep -h '#\{2\}' $(MAKEFILE_LIST) | sed 's/: #\{2\} /	/' | column -t -s '	')"
 
 gh-pages:
 # delete and recreate the existing "gh-pages" branch
