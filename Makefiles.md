@@ -1,4 +1,7 @@
-sample Makefile, with some Python specific logic
+sample Makefile, with some Python specific logic.
+
+NOTE: there should be hard tabs in here but the Markdown processing turns them into spaces.
+
 ```
 VERSION = $(shell cat VERSION)
 SED = sed
@@ -7,7 +10,7 @@ ifeq ($(shell uname), Darwin)
 endif
 
 help: ## Shows this help
-	@echo "$$(grep -h '#\{2\}' $(MAKEFILE_LIST) | sed 's/: #\{2\} /	/' | column -t -s '	')"
+&#9;@echo "$$(grep -h '#\{2\}' $(MAKEFILE_LIST) | sed 's/: #\{2\} /&#9;/' | column -t -s '&#9;')"
 
 gh-pages:
 # delete and recreate the existing "gh-pages" branch
