@@ -10,7 +10,7 @@ ifeq ($(shell uname), Darwin)
 endif
 
 help: ## Shows this help
-&#9;@echo "$$(grep -h '#\{2\}' $(MAKEFILE_LIST) | sed 's/: #\{2\} /&#9;/' | column -t -s '&#9;')"
+	@echo "$$(grep -h '#\{2\}' $(MAKEFILE_LIST) | sed 's/: #\{2\} /	/' | column -t -s '	')"
 
 gh-pages:
 # delete and recreate the existing "gh-pages" branch
