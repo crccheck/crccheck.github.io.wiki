@@ -14,15 +14,15 @@ help: ## Shows this help
 
 # TODO use prerequisites
 gh-pages: ## Publish to the Github Pages branch
-# delete and recreate the existing "gh-pages" branch
+# Delete and recreate the existing "gh-pages" branch
 	git branch -D $@ 2>/dev/null || true
 	git checkout -b $@
-# create static files:
+# Create static files:
 	grunt build
-# add them to the repo (wouldn't normally do this)
+# Add them to the repo (wouldn't normally do this)
 	git add -f css/app.css
 	git commit -m "deploy to $@"
-# have to use `-f` because you're not deploying master:
+# Ot's ok to force push here:
 	git push origin -f $@
 	git checkout -
 	git branch -D $@
