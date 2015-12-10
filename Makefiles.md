@@ -12,7 +12,8 @@ endif
 help: ## Shows this help
 	@echo "$$(grep -h '#\{2\}' $(MAKEFILE_LIST) | sed 's/: #\{2\} /	/' | column -t -s '	')"
 
-gh-pages:
+# TODO use prerequisites
+gh-pages: ## Publish to the Github Pages branch
 # delete and recreate the existing "gh-pages" branch
 	git branch -D $@ 2>/dev/null || true
 	git checkout -b $@
