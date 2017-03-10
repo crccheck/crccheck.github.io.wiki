@@ -3,7 +3,7 @@ sample Makefile, with some Python specific logic.
 NOTE: there should be hard tabs in here but the Markdown processing turns them into spaces.
 
 ```
-VERSION = $(shell cat VERSION)
+VERSION := $(shell cat VERSION)
 SED = sed
 ifeq ($(shell uname), Darwin)
 	SED = gsed
