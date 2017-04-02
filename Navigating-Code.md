@@ -16,7 +16,7 @@ How about your code? How far can you get knowing:
 1. A basic level of coding in any language
 2. An advanced familiarity with the language
 3. Knowledge of the patterns and tools used within the organization
-4. "" but within the team
+4. Knowledge of the patterns and tools used within the team
 4. You just made something only you understand
 
 Do you even know what other people in your organization would find familiar?
@@ -26,6 +26,8 @@ Do you even know what other people in your organization would find familiar?
 * Use standard build systems: npm scripts, Makefiles, etc.
 * Low complexity
 * Standard interfaces
+* Code review
+* Code review with outsiders
 
 ## Signs your code is hard to navigate
 
