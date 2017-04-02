@@ -2,6 +2,8 @@ I'm trying to develop an analogy to illustrate why people should write simpler c
 
 If you drop new code in front of someone, how quickly can they get to ![](http://s2.quickmeme.com/img/e1/e1cd867bc826d2e0cb3d654c7f92b3a561ded6676bf7637df357c4cb96c8d9d3.jpg)?
 
+The less someone has to spend to understand your code, the faster they can start contributing.
+
 How hard is it to get around your city? How far can you get knowing:
 
 1. We drive on the right hand side
@@ -18,3 +20,15 @@ How about your code? How far can you get knowing:
 4. You just made something only you understand
 
 Do you even know what other people in your organization would find familiar?
+
+## How to make code easier to navigate
+
+* Use standard build systems: npm scripts, Makefiles, etc.
+* Low complexity
+* Standard interfaces
+
+## Signs your code is hard to navigate
+
+* You have to touch many things to do one change
+* You have to have multiple windows open to trace logic
+* Code analysis tools won't process your code (dynamic imports, anything that breaks jump to definition)
