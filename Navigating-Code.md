@@ -33,6 +33,7 @@ Do you even know what other people in your organization would find familiar?
 
 ## Signs your code is hard to navigate
 
+* You have to learn something new to understand the code
 * You have to touch many things to do one change
 * You have to have multiple windows open to trace logic
 * Code analysis tools won't process your code (dynamic imports, anything that breaks jump to definition)
