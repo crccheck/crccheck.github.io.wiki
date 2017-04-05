@@ -13,7 +13,7 @@ How hard is it to get around your city? How far can you get knowing:
 
 How about your code? How far can you get knowing:
 
-1. A basic level of coding in any language
+1. A basic level of coding
 2. An advanced familiarity with the language
 3. Knowledge of the patterns and tools used within the organization
 4. Knowledge of the patterns and tools used within the team
