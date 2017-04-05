@@ -28,6 +28,8 @@ Do you even know what other people in your organization would find familiar?
 * Standard interfaces
 * Code review
 * Code review with outsiders
+* **Code like you have short-term memory loss**
+![](https://img.memesuper.com/68ebf95889a8efc554eebe7a5fb3fc5b_memento3-memento-dont-believe-his-lies_1050-591.jpeg)
 
 ## Signs your code is hard to navigate
 
