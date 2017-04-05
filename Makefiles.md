@@ -1,3 +1,5 @@
+NOTE: This is really out of date. I keep Makefile snippets in https://github.com/crccheck/yoyo/tree/master/snippets now
+
 sample Makefile, with some Python specific logic.
 
 NOTE: there should be hard tabs in here but the Markdown processing turns them into spaces.
