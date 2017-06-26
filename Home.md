@@ -14,4 +14,4 @@ script: tox -e $TOX_ENV
 sudo: false
 ```
 
-¯\\_(ツ)_/¯
+¯\\\_(ツ)\_/¯
