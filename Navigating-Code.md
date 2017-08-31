@@ -39,3 +39,5 @@ Do you even know what other people in your organization would find familiar?
 * Code analysis tools won't process your code (dynamic imports, anything that breaks jump to definition)
 * Code no one knows what it does
 * "Here be dragons" code
+
+https://css-tricks.com/write-better-code-3-levels-code-consistency/ calls this "consistency"
