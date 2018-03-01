@@ -36,6 +36,7 @@ Do you even know what other people in your organization would find familiar?
 * You have to learn something new to understand the code
 * You have to touch many things to do one change
 * You have to have multiple windows open to trace logic
+* It's impossible to create a concise snippet
 * Code analysis tools won't process your code (dynamic imports, anything that breaks jump to definition)
 * Code no one knows what it does
 * "Here be dragons" code
