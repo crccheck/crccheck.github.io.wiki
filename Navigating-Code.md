@@ -41,3 +41,14 @@ Do you even know what other people in your organization would find familiar?
 * "Here be dragons" code
 
 https://css-tricks.com/write-better-code-3-levels-code-consistency/ calls this "consistency"
+
+## The "Hello World" test
+
+Does your code look like it was copy pasted from an example? If so, good. Example code typically:
+
+* doesn't do a lot
+* is readable
+* well documented/self-documenting
+* uses the simplest syntax possible
+
+Would you be proud to put the code you wrote in the README for the project?
