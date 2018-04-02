@@ -5,3 +5,5 @@ The rare times it's ok to use single letter variables:
 * `x` for instance of an iterable (each)
 * `a` and `b` for when things come in pairs (sort, reduce)
 * `n` is like `i` but when something is a total/count (not used often these days)
+
+Even when I follow these guidelines, I typically go back and change variables to more detailed anyways.
