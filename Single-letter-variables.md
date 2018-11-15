@@ -1,3 +1,5 @@
+Avoid using single letter variables. 
+
 The rare times it's ok to use single letter variables:
 
 * Math because there's historical context for what each letter means
