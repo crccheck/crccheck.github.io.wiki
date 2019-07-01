@@ -9,4 +9,4 @@ Background reading:
 `req.id`
 
 ## Logging
-`req_id` -- From Bunyan https://github.com/trentm/node-bunyan#recommendedbest-practice-fields
+In JSON logs, have a `req_id` field. From Bunyan: https://github.com/trentm/node-bunyan#recommendedbest-practice-fields
