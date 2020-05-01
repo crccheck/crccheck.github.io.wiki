@@ -3,8 +3,8 @@
 Husky has soooo many dependencies. Why is it so complicated? Why does it take forever to install? Why does it spam my terminal with marketing messages?
 
 Instead:
-* Stick with Husky < 1.0
-* https://github.com/maxhoffmann/captain-git-hook
+* https://github.com/maxhoffmann/captain-git-hook (not maintained)
+* Stick with Husky < 1.0 (obsolete)
 
 ## Config
 
