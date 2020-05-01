@@ -1,12 +1,14 @@
 ## Husky
 
-Soooo many dependencies. Why is it so complicated?
+Husky has soooo many dependencies. Why is it so complicated? Why does it take forever to install? Why does it spam my terminal with marketing messages?
 
-Instead: 
+Instead:
+* Stick with Husky < 1.0
+* https://github.com/maxhoffmann/captain-git-hook
 
 ## Config
 
-Adds so friction and weird logging output. Very hard to test around.
+Adds so friction and weird logging output. Very hard to write tests around different configs.
 
 Instead: use environment variables
 
