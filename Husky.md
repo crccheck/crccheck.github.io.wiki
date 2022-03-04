@@ -1,0 +1,10 @@
+At its core, Husky is just a way to store [Git Hooks](https://git-scm.com/docs/githooks) in Git history. To achieve this, Husky makes you go through steps:
+
+1. edit your `package.json`' `scripts.prepare` to add Husky
+2. create hooks either by
+   1. Storing them in a `.husky` folder
+   2. Or in `husky.hooks` in your `package.json`
+
+This is a lot just to run `npm test` now and then!
+
+Husky has a bad history of design decisions. Before v5, installing Husky [required 47 packages](https://www.npmjs.com/package/husky/v/4.3.8)!!! Why does Husky need a whole ecosystem like `npx husky-init`? Overall Husky is a huge behemoth with a massive ecosystem that does nothing. It adds a lot of process that sounds fancy but does nothing. The package makes breaking changes all the time for nothing. It's a great example of the worst parts of JavaScript.
