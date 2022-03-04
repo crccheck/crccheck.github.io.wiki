@@ -11,10 +11,9 @@ Husky has a bad history of design decisions. Before v5, installing Husky [requir
 
 ## Alternative
 
-In your `package.json`:
+Instead of adding Husky@<1 or another git hook management package, I've been experimenting with this in my `package.json`:
 ```json
     "prepare": "echo 'npm run pre-commit' > .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit; echo 'npm run pre-push' > .git/hooks/pre-push && chmod +x .git/hooks/pre-push",
-    ...
     "pre-commit": "lint-staged",
     "pre-push": "npm test"
 ```
