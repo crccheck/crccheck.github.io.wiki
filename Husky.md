@@ -9,6 +9,8 @@ This is a lot just to run `npm test` now and then!
 
 Husky has a bad history of design decisions. Before v5, installing Husky [required 47 packages](https://www.npmjs.com/package/husky/v/4.3.8)!!! Why does Husky need a whole ecosystem like `npx husky-init`? Overall Husky is a huge behemoth with a massive ecosystem that does nothing. It adds a lot of process that sounds fancy but does nothing. The package makes breaking changes all the time for nothing. It's a great example of the worst parts of JavaScript.
 
+With so many recent frequent breaking changes. I've found that most repos with Husky are actually broken. As maintainers have upgraded Husky without making the appropriate config file updates. Husky is not worth it! Throw it away!
+
 ## Alternatives
 
 I've been experimenting with this in my `package.json`:
