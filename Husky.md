@@ -32,4 +32,4 @@ You can also use `npm install 'husky@<1'` to get [a good version of Husky](https
 
 There are also a lot of other Husky knock-offs:
 * https://github.com/vercel/git-hooks
-* Package agnostic: https://github.com/evilmartians/lefthook
+* Package agnostic: https://github.com/evilmartians/lefthook <-- interesting, but I'd rather use CI to check things instead of git hooks
