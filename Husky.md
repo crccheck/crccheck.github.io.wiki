@@ -18,6 +18,8 @@ I've been experimenting with this in my `package.json`:
     "pre-push": "npm test"
 ```
 
+Does it solve the 1000 use cases Husky solves? No. Does it make it easy to run npm scripts as git hooks? yes.
+
 You can also use `npm install 'husky@<1'` to get [a good version of Husky](https://www.npmjs.com/package/husky/v/0.14.3).
 
 There are also a lot of other Husky knock-offs. I don't know of one that's actually maintained.
