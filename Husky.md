@@ -9,11 +9,15 @@ This is a lot just to run `npm test` now and then!
 
 Husky has a bad history of design decisions. Before v5, installing Husky [required 47 packages](https://www.npmjs.com/package/husky/v/4.3.8)!!! Why does Husky need a whole ecosystem like `npx husky-init`? Overall Husky is a huge behemoth with a massive ecosystem that does nothing. It adds a lot of process that sounds fancy but does nothing. The package makes breaking changes all the time for nothing. It's a great example of the worst parts of JavaScript.
 
-## Alternative
+## Alternatives
 
-Instead of adding Husky@<1 or another git hook management package, I've been experimenting with this in my `package.json`:
+I've been experimenting with this in my `package.json`:
 ```json
     "prepare": "echo 'npm run pre-commit' > .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit; echo 'npm run pre-push' > .git/hooks/pre-push && chmod +x .git/hooks/pre-push",
     "pre-commit": "lint-staged",
     "pre-push": "npm test"
 ```
+
+You can also use `npm install 'husky@<1'` to get [a good version of Husky](https://www.npmjs.com/package/husky/v/0.14.3).
+
+There are also a lot of other Husky knock-offs. I don't know of one that's actually maintained.
