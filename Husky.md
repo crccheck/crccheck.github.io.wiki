@@ -13,6 +13,8 @@ With so many recent frequent breaking changes. I've found that most repos with H
 
 ## Alternatives
 
+### Create your own hooks
+
 I've been experimenting with this in my `package.json`:
 ```json
     "prepare": "echo 'npm run pre-commit' > .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit; echo 'npm run pre-push' > .git/hooks/pre-push && chmod +x .git/hooks/pre-push",
@@ -22,7 +24,11 @@ I've been experimenting with this in my `package.json`:
 
 Does it solve the 1000 use cases Husky solves? No. Does it make it easy to run npm scripts as git hooks? yes. It has 0 dependencies and shows exactly what it's doing without any abstractions.
 
-**Old Husky**. You can also use `npm install 'husky@<1'` to get [a good version of Husky](https://www.npmjs.com/package/husky/v/0.14.3).
+### Old Husky
+
+You can also use `npm install 'husky@<1'` to get [a good version of Husky](https://www.npmjs.com/package/husky/v/0.14.3).
+
+### Other packages
 
 There are also a lot of other Husky knock-offs:
 * https://github.com/vercel/git-hooks
