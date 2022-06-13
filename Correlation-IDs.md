@@ -14,3 +14,14 @@ In JSON logs, have a `req_id` field. From Bunyan: https://github.com/trentm/node
 ## See also
 
 Cloudflare RayID
+
+## What type of ID to use?
+
+The ideal id would have some information about the provenance of the ID
+
+* time
+* what service generated it
+* easy to implement (generate in VCL, Nginx)
+
+* UUID v1 - has time component
+* UUID v5 - random
