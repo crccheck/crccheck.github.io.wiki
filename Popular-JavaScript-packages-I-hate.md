@@ -6,7 +6,7 @@ Husky has soooo many dependencies. Why is it so complicated? Why does it take fo
 
 Adds so friction and weird logging output. Very hard to write tests around different configs.
 
-Instead: use environment variables
+Instead: use [dotenv](https://www.npmjs.com/package/dotenv)
 
 ## Winston
 
