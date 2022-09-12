@@ -30,3 +30,7 @@ https://www.apollographql.com/docs/react/data/queries/#supported-fetch-policies
 * Stale-while-revalidate
 
 https://developer.chrome.com/docs/workbox/caching-strategies-overview/
+
+## Related
+
+* https://en.wikipedia.org/wiki/Eventual_consistency
