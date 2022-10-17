@@ -1,6 +1,8 @@
-Capitalize proper nouns. In tech, many tools are also dictionary words. For example:
+Capitalize proper nouns. In tech, many tools are also dictionary words. Use the capitalization the tools' owners intended. For example:
 * celery the vegetable vs Celery the task runner
-When tech tools are lowercased to be cool, use backtick quotes. For example:
+* Sass and SCSS
+
+When tech tools have lowercase names to be cool, use backtick quotes. For example:
 * `npm`
 
 
