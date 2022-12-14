@@ -2,6 +2,7 @@ Capitalize proper nouns. In tech, many tools are also dictionary words. Use the 
 * celery the vegetable vs Celery the task runner
 * Sass and SCSS
 * rest vs REST as in APIs
+* Vault the Hashicorp product vs vault (1Password vault, or bank vault, or a generic secret vault)
 
 When tech tools have lowercase names to be cool, use backtick quotes. For example:
 * `npm`
