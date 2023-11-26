@@ -10,3 +10,10 @@ https://github.com/jetpack-io/typeid `user_2x4y6z8a0b1c2d3e4f5g6h7j8k`
 > TypeIDs are a modern, type-safe extension of UUIDv7. Inspired by a similar use of prefixes in Stripe's APIs.
 
 - https://news.ycombinator.com/item?id=36508811
+
+## Sqids
+https://sqids.org/
+
+> Sqids (pronounced "squids") is an open-source library that lets you generate YouTube-looking IDs from numbers. These IDs are short, can be generated from a custom alphabet and are guaranteed to be collision-free
+
+- https://news.ycombinator.com/item?id=38414914
