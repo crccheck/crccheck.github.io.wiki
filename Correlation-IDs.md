@@ -1,6 +1,6 @@
 Background reading:
 
-## Which header to use?
+## Which HTTP header to use?
 `X-Request-ID` seems to be the most popular
 
 * Heroku https://devcenter.heroku.com/articles/http-request-id
