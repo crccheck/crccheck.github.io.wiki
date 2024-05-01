@@ -3,7 +3,11 @@ This is about Git flow, not Git Flow
 
 ## TKTKTK
 
-- Use Conventional Commits https://www.conventionalcommits.org
+### Use Conventional Commits
+
+https://www.conventionalcommits.org
+Sometimes, it costs you a few extra characters, but it's a good system. Required for low effort decent quality changelogs and semver.
+![](https://frinkiac.com/img/S06E14/132515.jpg)
 
 
 ## Merge or squash?
