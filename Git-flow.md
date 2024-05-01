@@ -1,3 +1,5 @@
+This is about Git flow, not Git Flow
+
 - Use Conventional Commits https://www.conventionalcommits.org
 
 
