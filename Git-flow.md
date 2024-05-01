@@ -1,7 +1,7 @@
 This is about Git flow, not Git Flow
 
 
-## TKTKTK
+## Good Git ideas
 
 ### Use Conventional Commits
 
@@ -10,7 +10,7 @@ Sometimes, it costs you a few extra characters, but it's a good system. Required
 ![](https://frinkiac.com/img/S06E14/132515.jpg)
 
 
-## Merge or squash?
+### Squash merge your branches
 
 You should almost always just do squash merges.
 
