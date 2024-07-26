@@ -1,6 +1,11 @@
 ## autoinc
 
+1 2 3 4 5 ...
+
 ## uuid
+
+v4 for randomness
+Look into the new v6 v7 v8 https://blog.scaledcode.com/blog/analyzing-new-unique-id/
 
 ## Snowflake
 https://blog.twitter.com/engineering/en_us/a/2010/announcing-snowflake
