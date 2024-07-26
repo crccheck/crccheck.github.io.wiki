@@ -2,6 +2,7 @@ Questions to ask:
 1. Can I generate this ID in the database?
 2. What's predictable/unpredictable about this method?
 3. Efficiency?
+4. url safety (safe for whatever transport)?
 
 ## autoinc
 
