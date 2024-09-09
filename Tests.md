@@ -4,7 +4,7 @@ Be deliberate about when you use a derived or a literal value. If unsure, use th
 
 I always use the literal value for regression tests. The test is documenting a specific case. It needs to be searchable/copy pastable.
 
-I use the derived value when I want to document a connection in the test to something else.
+I _do_ use a derived value when I want to document a connection to something else.
 
 ### Example
 
