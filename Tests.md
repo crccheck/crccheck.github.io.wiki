@@ -8,20 +8,20 @@ I _do_ use a derived value when I want to document a connection to something els
 
 ### Example
 
-Bad: What if your test doesn't actually do anything and `after - before` is 0? This test would not catch it
+Bad: What if your test doesn't actually do anything and `result["num_matches"]` is 0? This test would not catch it
 ```
-assert (after - before) == result["num_matches"]
+assert result["num_matches"] == (after - before)
 ```
 
 versus this test. You immediately know more about what happened in the test and what the output actually looks like.
 
 ```
-assert 1 == result["num_matches"]
+assert result["num_matches"] == 1
 ```
 
 Alternative:
 If `num_matches` is not deterministic, you can't use a literal value, but you can throw in a sanity check.
 ```
-assert (after - before) == result["num_matches"]
-assert (after - before) > 0
+assert result["num_matches"] == (after - before)
+assert result["num_matches"] > 0
 ```
