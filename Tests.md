@@ -13,14 +13,14 @@ Bad: What if your test doesn't actually do anything and `after - before` is 0? T
 assert (after - before) == result["num_matches"]
 ```
 
-versus
+versus this test. You immediately know more about what happened in the test and what the output actually looks like.
 
 ```
 assert 1 == result["num_matches"]
 ```
 
 Alternative:
-If `num_matches` is not deterministic, throw in a sanity check.
+If `num_matches` is not deterministic, you can't use a literal value, but you can throw in a sanity check.
 ```
 assert (after - before) == result["num_matches"]
 assert (after - before) > 0
