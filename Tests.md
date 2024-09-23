@@ -3,6 +3,8 @@
 Be deliberate about when you use a derived or a literal value. If unsure, use the literal value.
 
 I always use the literal value for regression tests. The test is documenting a specific case. It needs to be searchable/copy pastable.
+Seeing actual values in tests is the simplest to write and read and maintain. If it breaks, it breaks in obvious and easy to fix ways.
+Obviously, if the value changes frequently (more than once a year), use a derived value.
 
 I _do_ use a derived value when I want to document a connection to something else.
 
