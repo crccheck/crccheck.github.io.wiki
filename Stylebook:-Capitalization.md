@@ -1,7 +1,11 @@
 It's important to use proper capitalization when writing to accurately communicate your intent. For example:
-* Git - The version control system
-* `git` - The command line tool for Git
-* git - a foolish or worthless person
+1. git
+   * Git - The version control system
+   * `git` - The command line tool for Git
+   * git - a foolish or worthless person
+2. canonical
+   * Canonical – the company that maintains Ubuntu
+   * canonical – the official way of doing something 
 
 When writing titles, I prefer _down style_ capitalization instead of _up style_. With up style, everything is capitalized so you can't tell if words are proper nouns.
 
