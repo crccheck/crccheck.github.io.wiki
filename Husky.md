@@ -1,3 +1,5 @@
+I hate Husky, and you should too #shitlist
+
 At its core, Husky is just a way to store [Git Hooks](https://git-scm.com/docs/githooks) in Git history. To achieve this, Husky makes you go through steps:
 
 1. edit your `package.json`' `scripts.prepare` to add Husky
