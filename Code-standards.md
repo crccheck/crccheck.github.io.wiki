@@ -9,6 +9,7 @@ Use custom errors
 ## REST APIs
 
 * Always return `statusCode`. Don't assume clients will have access to HTTP headers or status
+* Similarity, return data nested in `data`. Don't assume clients will have access to HTTP headers or status
 
 ### Reading
 
