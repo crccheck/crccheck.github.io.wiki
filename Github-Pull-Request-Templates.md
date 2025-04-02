@@ -21,14 +21,18 @@ paragraph_describing_what_the_negative_impact_could_be
 testing_instructions__include_screenshots_for_visual_changes
 ```
 
-The summary section should have all the context needed to solve the problem should be here. Readers **should never** have to navigate a JIRA/Trello/Github to learn more. If one exists, copy paste the content in.
+The summary section should have all the context needed to solve the problem should be here. Readers **should never** have to navigate a JIRA/Trello/Github to learn more. If one exists, copy paste the content in. If your PR needs special steps to deploy, write them down.
 
 **Risks** documents the potential negative impact of this PR. By making people associate risk with how easy a PR is to review, we encourage less risky PRs. This should be short. If you're not sure if it goes in Risks or Summary, put it in Summary. For example breaking changes should go into the summary.
 
 **Verifying the change** should have everything the reviewer needs to do to test your change:
 * `curl` commands
+* API responses
 * log output
 * screenshots
 
+Things to communicate in a pull request description:
+1. cost/benefit of a feature
+   1. document technical debt cost like how bills research cost in a fiscal note
 
 https://docs.google.com/presentation/d/1B9-IjIEJN50KiRVkLqTuE2ZFb--Z0jKSPMKs9VzOsU0/edit#slide=id.p
