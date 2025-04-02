@@ -2,7 +2,7 @@ Pull request templates need to be:
 1. terse
 1. fast. I use snake_case for prompts because I can double click to replace them
 
-Don't use checklists; checklists become noise that humans ignore, and unchecked items make it look like your PR is a work in progress.
+**Don't use checklists**; checklists become noise that humans ignore, and unchecked items make it look like your PR is a work in progress.
 Reserve checklists for actual TODO lists and maybe as triggers for automation
 
 ## My go to PR template
