@@ -23,7 +23,7 @@ testing_instructions__include_screenshots_for_visual_changes
 
 The summary section should have all the context needed to solve the problem should be here. Readers **should never** have to navigate a JIRA/Trello/Github to learn more. If one exists, copy paste the content here. If your PR needs special steps to deploy, write them down. No heading is needed.
 
-**Risks** tersely document the potential negative impacts of this PR. This section exists to force people to think about this. Lower risk PRs are easier to review, so encourage less risky PRs. If you're not sure if it goes in Risks or Summary, put it in Summary. For example breaking changes should go into the Summary.
+**Risks** tersely document the potential negative impacts of this PR. This section exists to force people to think about this. Lower risk PRs are easier to review, so encourage less risky PRs. If you're not sure if it goes in Risks or Summary, put it in Summary. For example breaking changes should go into the Summary. TBH you don't need this, but you should always think about it.
 
 **Verifying the change** should have everything the reviewer needs to do to test your change:
 * `curl` commands
