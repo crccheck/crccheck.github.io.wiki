@@ -34,6 +34,7 @@ The summary section should have all the context needed to solve the problem shou
 Cover your own ass (CYOA) things to communicate:
 1. cost/benefit of a feature
    1. document technical debt cost like how a legislative bill's costs are documented in a fiscal note
+   2. Example: If you need 10000 lines of code to replicate a browser alert box... maybe this PR should just get closed
 2. design tradeoffs. Like a mini architectural decision record (ADR). Preempt questions about why you chose a particular approach (for example. "I optimized this to be easier to delete later")
 3. design research/prior art. Similar to point 2. It can save a lot of time and words to say "this works just like Technology X"
 
