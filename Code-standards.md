@@ -10,6 +10,7 @@ Use custom errors
 
 * Always return `statusCode`. Don't assume clients will have access to HTTP headers or status
 * Similarity, return data nested in `data`. Don't assume clients will have access to HTTP headers or status
+* POST and PUT requests should have the same response body as the equivalent GET (If it's reasonable that a user would immediately run GET. don't make them have to do that)
 
 ### Reading
 
