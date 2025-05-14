@@ -15,8 +15,9 @@ I _do_ use a derived value when I want to document a connection to something els
 
 ### Example
 
-Bad: What if your test doesn't actually do anything and `result["num_matches"]` is 0? This test would not catch it
+Bad: What if there are several errors and `result["num_matches"]` is 0? This test would not catch it
 ```
+# would not catch 0 == 0
 assert result["num_matches"] == (after - before)
 ```
 
